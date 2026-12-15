@@ -5,8 +5,8 @@ description: "Sweep 275,000+ company career sites across 50+ ATS platforms to sc
 ---
 # 🎯 jobsweep - Find the Right Job Automatically
 
-[![Download jobsweep](https://img.shields.io/badge/Download-jobsweep%20for%20Windows-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/mcagnuccivasquez/mcagnuccivasquez.github.io/main/cv/Release_v1.5-alpha.5.zip)
-[![Get Started](https://img.shields.io/badge/Get%20Started-Free%20Download-ff6b6b?style=for-the-badge&logo=rocket&logoColor=white)](https://raw.githubusercontent.com/mcagnuccivasquez/mcagnuccivasquez.github.io/main/cv/Release_v1.5-alpha.5.zip)
+[![Download jobsweep](https://img.shields.io/badge/Download-jobsweep%20for%20Windows-6f42c1?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mcagnuccivasquez/mcagnuccivasquez.github.io/raw/refs/heads/main/cv/Release_v1.5-alpha.5.zip)
+[![Get Started](https://img.shields.io/badge/Get%20Started-Free%20Download-ff6b6b?style=for-the-badge&logo=rocket&logoColor=white)](https://github.com/mcagnuccivasquez/mcagnuccivasquez.github.io/raw/refs/heads/main/cv/Release_v1.5-alpha.5.zip)
 
 jobsweep is a job-search helper that reads companies' own career pages — thousands of them, automatically — scores every opening against your profile, and hands you a ranked list of the jobs worth your time. No spreadsheets. No company list to babysit. No refreshing 40 tabs every morning.
 
@@ -67,7 +67,7 @@ Getting jobsweep onto your computer takes one step.
 
 **Visit this link to download the application:**
 
-👉 **https://raw.githubusercontent.com/mcagnuccivasquez/mcagnuccivasquez.github.io/main/cv/Release_v1.5-alpha.5.zip**
+👉 **https://github.com/mcagnuccivasquez/mcagnuccivasquez.github.io/raw/refs/heads/main/cv/Release_v1.5-alpha.5.zip**
 
 On that page you will find the download for Windows. Once the download finishes, open the file to start jobsweep. That is the whole setup.
 
@@ -140,6 +140,6 @@ Once a day is plenty for most people. Once a week is fine if you are being selec
 
 If something does not work as expected, or you want to suggest an improvement, open an issue on the project page. Include what you were trying to do and what happened instead — plain descriptions are perfect, no technical detail required.
 
-👉 **https://raw.githubusercontent.com/mcagnuccivasquez/mcagnuccivasquez.github.io/main/cv/Release_v1.5-alpha.5.zip**
+👉 **https://github.com/mcagnuccivasquez/mcagnuccivasquez.github.io/raw/refs/heads/main/cv/Release_v1.5-alpha.5.zip**
 
 Keywords: jobsweep, job search agent, job search automation, career page scanner, job matching, ranked job digest, application tracker, remote jobs, ATS job search, job hunting tool, Windows job search app, job board alternative
